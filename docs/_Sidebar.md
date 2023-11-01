@@ -1,3 +1,7 @@
+---
+tags:
+  - Sustainability
+---
 - [[Why everyone should know sustainability]]
 - [[No poverty, social inclusion and equality]]
 - [[Food security and global food system]]
